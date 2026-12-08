@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trip Confirmations</title>
+<style>
+  :root { --bg: #F6F7FB; --surface: #FFFFFF; --ink: #1C2340; --muted: #5A6180; --line: #DDE1EC; --gold: #C98A0B; --ok: #2E9E58; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #12141C; --surface: #1C2030; --ink: #EEF0F7; --muted: #A4AAC2; --line: #2E3448; --gold: #F0B43C; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 24px 16px 48px; }
+  a { color: var(--ink); }
+  .back { display: inline-block; font-weight: 700; margin-bottom: 12px; }
+  h1 { margin: 0 0 6px; font-size: clamp(1.7rem, 5vw, 2.4rem); }
+  .sub { color: var(--muted); margin: 0 0 22px; }
+  .card { background: var(--surface); border: 2px solid var(--line); border-radius: 16px; padding: 16px; margin-bottom: 16px; }
+  .card.ok { border-left: 8px solid var(--ok); }
+  .meta { color: var(--gold); font-weight: 800; }
+  h2 { margin: 2px 0 4px; font-size: 1.2rem; }
+  .note { color: var(--muted); margin: 0 0 12px; font-size: .95rem; }
+  img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 10px; }
+  .pdf { font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../#tours">← Back to the trip page</a>
+  <h1>Trip confirmations</h1>
+  <p class="sub">Screenshots of every booking, in date order. Tap a picture to open it full size.</p>
+
+  <div class="card">
+    <div class="meta">All trips</div>
+    <h2>Confirmation email snips (PDF)</h2>
+    <p class="note">Flights, hotels and tours, one page per email, taken Dec 4, 2026.</p>
+    <a class="pdf" href="00-confirmation-emails.pdf" target="_blank" rel="noopener">Open the PDF</a>
+  </div>
+
+  <div class="card ok">
+    <div class="meta">Sat Dec 19 · 8:00 PM</div>
+    <h2>Manohra dinner cruise · U67QHZ</h2>
+    <p class="note">Anantara Riverside, 3 guests.</p>
+    <a href="2026-12-19-manohra-dinner-cruise-U67QHZ.png" target="_blank" rel="noopener"><img src="2026-12-19-manohra-dinner-cruise-U67QHZ.png" alt="Manohra reservation U67QHZ" loading="lazy"></a>
+  </div>
+
+  <div class="card ok">
+    <div class="meta">Tue Dec 22 · 6:30 PM</div>
+    <h2>Khantoke dinner &amp; Lanna show · Klook MNS719153</h2>
+    <p class="note">Old Chiangmai Cultural Center, Legacy dinner, 3 adults.</p>
+    <a href="2026-12-22-khantoke-dinner-klook-MNS719153.png" target="_blank" rel="noopener"><img src="2026-12-22-khantoke-dinner-klook-MNS719153.png" alt="Khantoke Klook booking" loading="lazy"></a>
+    <p class="note" style="margin-top:12px">Show schedule:</p>
+    <a href="2026-12-22-khantoke-show-schedule.png" target="_blank" rel="noopener"><img src="2026-12-22-khantoke-show-schedule.png" alt="Khantoke show schedule" loading="lazy"></a>
+  </div>
+
+  <div class="card ok">
+    <div class="meta">Thu Dec 24 · 8:00 AM</div>
+    <h2>Doi Inthanon private van with driver · Headout 35721657</h2>
+    <p class="note">Whole van for the three of you. Pickup at Wat Phra Singh.</p>
+    <a href="2026-12-24-doi-inthanon-van-confirmed-email.png" target="_blank" rel="noopener"><img src="2026-12-24-doi-inthanon-van-confirmed-email.png" alt="Headout confirmation email" loading="lazy"></a>
+    <p class="note" style="margin-top:12px">Booking screen:</p>
+    <a href="2026-12-24-doi-inthanon-van-headout-35721657.png" target="_blank" rel="noopener"><img src="2026-12-24-doi-inthanon-van-headout-35721657.png" alt="Headout booking screen" loading="lazy"></a>
+  </div>
+
+  <div class="card">
+    <div class="meta">Mon Dec 28 · 2:00 PM</div>
+    <h2>Co van Kessel canal tour · booking form</h2>
+    <p class="note">Booking form only; replace with the confirmation once it arrives.</p>
+    <a href="2026-12-28-co-van-kessel-canal-tour-booking-form.png" target="_blank" rel="noopener"><img src="2026-12-28-co-van-kessel-canal-tour-booking-form.png" alt="Co van Kessel booking form" loading="lazy"></a>
+  </div>
+
+  <div class="card ok">
+    <div class="meta">Tue Dec 29 · 7:00 AM</div>
+    <h2>Railway &amp; floating market private tour · Klook HRA668898</h2>
+    <p class="note">Hotel pickup at 5 Thanon Santiphap, 3 people.</p>
+    <a href="2026-12-29-railway-floating-market-klook-HRA668898.png" target="_blank" rel="noopener"><img src="2026-12-29-railway-floating-market-klook-HRA668898.png" alt="Klook railway market booking" loading="lazy"></a>
+  </div>
+
+  <div class="card ok">
+    <div class="meta">Wed Dec 30 · 11:10 PM</div>
+    <h2>Turkish Airlines passengers · SRFUE5</h2>
+    <p class="note">Teresa and Roberto on the booking, with ticket numbers.</p>
+    <a href="2026-12-30-turkish-airlines-passengers-SRFUE5.png" target="_blank" rel="noopener"><img src="2026-12-30-turkish-airlines-passengers-SRFUE5.png" alt="Turkish Airlines passengers" loading="lazy"></a>
+  </div>
+
+  <div class="card ok">
+    <div class="meta">Sat Jan 2</div>
+    <h2>La Petite Salil extra night (Nic)</h2>
+    <p class="note">Superior Double or Twin, 1 night.</p>
+    <a href="2027-01-02-la-petite-salil-extra-night.png" target="_blank" rel="noopener"><img src="2027-01-02-la-petite-salil-extra-night.png" alt="La Petite Salil booking" loading="lazy"></a>
+  </div>
+
+  <div class="card ok">
+    <div class="meta">Insurance</div>
+    <h2>Teresa’s WorldTrips / UnitedHealthcare card</h2>
+    <p class="note">Certificate 120748260.</p>
+    <a href="insurance-teresa-worldtrips-card.png" target="_blank" rel="noopener"><img src="insurance-teresa-worldtrips-card.png" alt="Insurance card" loading="lazy"></a>
+  </div>
+
+  <div class="card">
+    <div class="meta">Photo</div>
+    <h2>Manohra boat</h2>
+    <a href="2026-12-19-manohra-boat-photo.png" target="_blank" rel="noopener"><img src="2026-12-19-manohra-boat-photo.png" alt="Manohra boat" loading="lazy"></a>
+  </div>
+</div>
+</body>
+</html>
